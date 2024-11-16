@@ -3,6 +3,4 @@ project(linux_homeworks)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(linux_lessons main.cpp
-        main.cpp
-        main.cpp)
+add_subdirectory(Utils/SuperRM)
