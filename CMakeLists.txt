@@ -3,4 +3,5 @@ project(linux_homeworks)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_subdirectory(Utils/SuperRM)
+
+add_subdirectory(Demo/ThreadPool)
