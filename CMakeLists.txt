@@ -3,4 +3,6 @@ project(linux_homeworks)
 
 set(CMAKE_CXX_STANDARD 20)
 
+add_subdirectory(Demo/ThreadPool)
+
 add_subdirectory(Demo/BlockingQueue)
